@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Dragon
+
+Model:DRG-7ALAG
+
+Mass:60
+
+Myomer:Standard
+
+Heat Sinks:13 single
+
+Engine:300 is xl engine
+
+Config:Biped BattleMech
+
+Techbase:Inner Sphere
+
+Walk Mp:5
+
+Structure:is endo steel
+
+Cockpit:standard cockpit
+
+Gyro:standard gyro
+
+Armor:standard armor
+
+La Armor:14
+
+Ra Armor:14
+
+Lt Armor:16
+
+Rt Armor:16
+
+Ct Armor:27
+
+Hd Armor:9
+
+Ll Armor:18
+
+Rl Armor:18
+
+Rtl Armor:8
+
+Rtr Armor:8
+
+Rtc Armor:12
+
+Center Torso:
+is xl engine
+is xl engine
+is xl engine
+gyro
+gyro
+gyro
+gyro
+is xl engine
+is xl engine
+is xl engine
+isstreaksrm4
+isstreaksrm4
+
+Head:
+life support
+sensors
+cockpit
+is endo steel
+sensors
+life support
+
+Left Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+heat sink
+is medium laser
+is medium laser
+is medium laser
+is endo steel
+is endo steel
+is endo steel
+-Empty-
+-Empty-
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+is endo steel
+is endo steel
+
+Left Torso:
+is xl engine
+is xl engine
+is xl engine
+is medium laser
+is endo steel
+is endo steel
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+is gauss rifle
+is gauss rifle
+is gauss rifle
+is gauss rifle
+is gauss rifle
+is gauss rifle
+is gauss rifle
+is endo steel
+is endo steel
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+is endo steel
+is endo steel
+
+Right Torso:
+is xl engine
+is xl engine
+is xl engine
+is streak srm 4 ammo
+is ammo gauss
+is ammo gauss
+iscase
+is endo steel
+is endo steel
+-Empty-
+-Empty-
+-Empty-
+
+Era:3050
+

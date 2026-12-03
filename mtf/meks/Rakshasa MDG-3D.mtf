@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Rakshasa
+
+Model:MDG-3D
+
+Mass:75
+
+Myomer:Standard
+
+Heat Sinks:15 double
+
+Engine:375 is xl engine
+
+Config:Biped BattleMech
+
+Techbase:Mixed (IS Chassis)
+
+Walk Mp:5
+
+Structure:is endo steel
+
+Cockpit:standard cockpit
+
+Gyro:standard gyro
+
+Armor:is ferro-fibrous armor
+
+La Armor:21
+
+Ra Armor:21
+
+Lt Armor:22
+
+Rt Armor:22
+
+Ct Armor:32
+
+Hd Armor:9
+
+Ll Armor:28
+
+Rl Armor:28
+
+Rtl Armor:7
+
+Rtr Armor:7
+
+Rtc Armor:9
+
+Center Torso:
+is xl engine
+is xl engine
+is xl engine
+gyro
+gyro
+gyro
+gyro
+is xl engine
+is xl engine
+is xl engine
+is endo steel
+is endo steel
+
+Head:
+life support
+sensors
+cockpit
+is ferro-fibrous armor
+sensors
+life support
+
+Left Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+clerlargelaser
+clersmalllaser
+is endo steel
+is endo steel
+is endo steel
+is ferro-fibrous armor
+is ferro-fibrous armor
+is ferro-fibrous armor
+is ferro-fibrous armor
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+is endo steel
+is ferro-fibrous armor
+
+Left Torso:
+is xl engine
+is xl engine
+is xl engine
+clermediumlaser
+extended lrm 10
+extended lrm 10
+extended lrm 10
+extended lrm 10
+is ammo extended lrm-10
+is ferro-fibrous armor
+is endo steel
+is endo steel
+
+Right Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+clerlargelaser
+clersmalllaser
+is endo steel
+is endo steel
+is endo steel
+is ferro-fibrous armor
+is ferro-fibrous armor
+is ferro-fibrous armor
+is ferro-fibrous armor
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+is endo steel
+is ferro-fibrous armor
+
+Right Torso:
+is xl engine
+is xl engine
+is xl engine
+extended lrm 10
+extended lrm 10
+extended lrm 10
+extended lrm 10
+is ammo extended lrm-10
+is ferro-fibrous armor
+is ferro-fibrous armor
+is endo steel
+is endo steel
+
+Era:3148
+

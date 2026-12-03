@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Falconer
+
+Model:FLC-12X
+
+Mass:75
+
+Myomer:Standard
+
+Heat Sinks:12 double
+
+Engine:375 is xl engine
+
+Config:Biped BattleMech
+
+Techbase:Mixed (IS Chassis)
+
+Walk Mp:5
+
+Structure:is endo steel
+
+Cockpit:standard cockpit
+
+Gyro:standard gyro
+
+Armor:standard armor
+
+La Armor:19
+
+Ra Armor:19
+
+Lt Armor:21
+
+Rt Armor:21
+
+Ct Armor:31
+
+Hd Armor:9
+
+Ll Armor:22
+
+Rl Armor:22
+
+Rtl Armor:6
+
+Rtr Armor:6
+
+Rtc Armor:8
+
+Center Torso:
+is xl engine
+is xl engine
+is xl engine
+gyro
+gyro
+gyro
+gyro
+is xl engine
+is xl engine
+is xl engine
+jump jet
+is endo steel
+
+Head:
+life support
+sensors
+cockpit
+is endo steel
+sensors
+life support
+
+Left Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+large re-engineered laser
+large re-engineered laser
+large re-engineered laser
+large re-engineered laser
+large re-engineered laser
+is endo steel
+is endo steel
+is endo steel
+chameleon light polarization shield
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+jump jet
+chameleon light polarization shield
+
+Left Torso:
+is xl engine
+is xl engine
+is xl engine
+jump jet
+isermediumlaser
+isermediumlaser
+is endo steel
+is endo steel
+is endo steel
+is endo steel
+is endo steel
+chameleon light polarization shield
+
+Right Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+cl gauss rifle
+cl gauss rifle
+cl gauss rifle
+cl gauss rifle
+cl gauss rifle
+cl gauss rifle
+is endo steel
+is endo steel
+chameleon light polarization shield
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+jump jet
+chameleon light polarization shield
+
+Right Torso:
+is xl engine
+is xl engine
+is xl engine
+jump jet
+isermediumlaser
+isermediumlaser
+cl ammo gauss
+cl ammo gauss
+is endo steel
+is endo steel
+chameleon light polarization shield
+-Empty-
+
+Era:3081
+

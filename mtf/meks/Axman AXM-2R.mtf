@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Axman
+
+Model:AXM-2R
+
+Mass:65
+
+Myomer:Standard
+
+Heat Sinks:10 double
+
+Engine:260 is xl engine
+
+Config:Biped BattleMech
+
+Techbase:Inner Sphere
+
+Walk Mp:4
+
+Structure:standard internal
+
+Cockpit:standard cockpit
+
+Gyro:standard gyro
+
+Armor:is ferro-fibrous armor
+
+La Armor:20
+
+Ra Armor:20
+
+Lt Armor:24
+
+Rt Armor:24
+
+Ct Armor:34
+
+Hd Armor:9
+
+Ll Armor:30
+
+Rl Armor:30
+
+Rtl Armor:6
+
+Rtr Armor:6
+
+Rtc Armor:8
+
+Center Torso:
+is xl engine
+is xl engine
+is xl engine
+gyro
+gyro
+gyro
+gyro
+is xl engine
+is xl engine
+is xl engine
+is ferro-fibrous armor
+-Empty-
+
+Head:
+life support
+sensors
+cockpit
+is ferro-fibrous armor
+sensors
+life support
+
+Left Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+is large pulse laser
+is large pulse laser
+is ferro-fibrous armor
+is ferro-fibrous armor
+is ferro-fibrous armor
+is ferro-fibrous armor
+is ferro-fibrous armor
+is ferro-fibrous armor
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+jump jet
+jump jet
+
+Left Torso:
+is xl engine
+is xl engine
+is xl engine
+is srm 6
+is srm 6
+isartemisiv
+is ammo srm 6
+is ammo srm 6
+iscase
+is ferro-fibrous armor
+is ferro-fibrous armor
+is ferro-fibrous armor
+
+Right Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+is medium pulse laser
+is medium pulse laser
+hatchet
+hatchet
+hatchet
+hatchet
+hatchet
+is ferro-fibrous armor
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+jump jet
+jump jet
+
+Right Torso:
+is xl engine
+is xl engine
+is xl engine
+is srm 6
+is srm 6
+isartemisiv
+beagleactiveprobe
+beagleactiveprobe
+is guardian ecm
+is guardian ecm
+is ferro-fibrous armor
+is ferro-fibrous armor
+
+Era:3049
+

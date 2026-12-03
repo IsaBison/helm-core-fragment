@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Hermes II
+
+Model:HER-2R
+
+Mass:40
+
+Myomer:Standard
+
+Heat Sinks:10 double
+
+Engine:240 fusion engine
+
+Config:Biped BattleMech
+
+Techbase:Inner Sphere
+
+Walk Mp:6
+
+Structure:standard internal
+
+Cockpit:standard cockpit
+
+Gyro:standard gyro
+
+Armor:standard armor
+
+La Armor:11
+
+Ra Armor:11
+
+Lt Armor:14
+
+Rt Armor:14
+
+Ct Armor:17
+
+Hd Armor:9
+
+Ll Armor:14
+
+Rl Armor:14
+
+Rtl Armor:5
+
+Rtr Armor:5
+
+Rtc Armor:6
+
+Center Torso:
+fusion engine
+fusion engine
+fusion engine
+gyro
+gyro
+gyro
+gyro
+fusion engine
+fusion engine
+fusion engine
+-Empty-
+-Empty-
+
+Head:
+life support
+sensors
+cockpit
+-Empty-
+sensors
+life support
+
+Left Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+flamer
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+-Empty-
+-Empty-
+
+Left Torso:
+isdoubleheatsink
+isdoubleheatsink
+isdoubleheatsink
+is er large laser
+is er large laser
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+-Empty-
+-Empty-
+
+Right Torso:
+is er large laser
+is er large laser
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Era:2781
+

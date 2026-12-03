@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Mad Cat Mk II
+
+Model:7
+
+Mass:90
+
+Myomer:Standard
+
+Heat Sinks:14 double
+
+Engine:360 clan xl engine
+
+Config:Biped BattleMech
+
+Techbase:Clan
+
+Walk Mp:4
+
+Structure:clan endo steel
+
+Cockpit:standard cockpit
+
+Gyro:standard gyro
+
+Armor:cl ferro-fibrous armor
+
+La Armor:27
+
+Ra Armor:27
+
+Lt Armor:26
+
+Rt Armor:26
+
+Ct Armor:38
+
+Hd Armor:9
+
+Ll Armor:34
+
+Rl Armor:34
+
+Rtl Armor:8
+
+Rtr Armor:8
+
+Rtc Armor:12
+
+Center Torso:
+clan xl engine
+clan xl engine
+clan xl engine
+gyro
+gyro
+gyro
+gyro
+clan xl engine
+clan xl engine
+clan xl engine
+jump jet
+clan endo steel
+
+Head:
+life support
+sensors
+cockpit
+cl ferro-fibrous armor
+sensors
+life support
+
+Left Arm:
+shoulder
+upper arm actuator
+clrotaryac5
+clrotaryac5
+clrotaryac5
+clrotaryac5
+clrotaryac5
+clrotaryac5
+clrotaryac5
+clrotaryac5
+clrotaryac5 ammo
+clrotaryac5 ammo
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+clan endo steel
+clan endo steel
+
+Left Torso:
+clan xl engine
+clan xl engine
+jump jet
+clstreaklrm10
+clstreaklrm10
+clermediumlaser
+clersmalllaser
+clan streak lrm 10 ammo
+clan endo steel
+clan endo steel
+clan endo steel
+clan endo steel
+
+Right Arm:
+shoulder
+upper arm actuator
+clrotaryac5
+clrotaryac5
+clrotaryac5
+clrotaryac5
+clrotaryac5
+clrotaryac5
+clrotaryac5
+clrotaryac5
+clrotaryac5 ammo
+clrotaryac5 ammo
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+cl ferro-fibrous armor
+cl ferro-fibrous armor
+
+Right Torso:
+clan xl engine
+clan xl engine
+jump jet
+clstreaklrm10
+clstreaklrm10
+clermediumlaser
+clersmalllaser
+clan streak lrm 10 ammo
+cl ferro-fibrous armor
+cl ferro-fibrous armor
+cl ferro-fibrous armor
+cl ferro-fibrous armor
+
+Era:3142
+

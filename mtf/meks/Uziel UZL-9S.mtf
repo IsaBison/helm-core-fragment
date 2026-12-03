@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Uziel
+
+Model:UZL-9S
+
+Mass:50
+
+Myomer:Standard
+
+Heat Sinks:10 double
+
+Engine:300 is xl engine
+
+Config:Biped BattleMech
+
+Techbase:Inner Sphere
+
+Walk Mp:6
+
+Structure:is endo steel
+
+Cockpit:standard cockpit
+
+Gyro:standard gyro
+
+Armor:standard armor
+
+La Armor:12
+
+Ra Armor:12
+
+Lt Armor:14
+
+Rt Armor:14
+
+Ct Armor:17
+
+Hd Armor:9
+
+Ll Armor:18
+
+Rl Armor:18
+
+Rtl Armor:4
+
+Rtr Armor:4
+
+Rtc Armor:6
+
+Center Torso:
+is xl engine
+is xl engine
+is xl engine
+gyro
+gyro
+gyro
+gyro
+is xl engine
+is xl engine
+is xl engine
+is srm 6
+is srm 6
+
+Head:
+life support
+sensors
+cockpit
+is endo steel
+sensors
+life support
+
+Left Arm:
+shoulder
+upper arm actuator
+light ppc
+light ppc
+ppc capacitor
+is endo steel
+is endo steel
+is endo steel
+is endo steel
+is endo steel
+is endo steel
+-Empty-
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+is ammo srm 6
+is endo steel
+
+Left Torso:
+is xl engine
+is xl engine
+is xl engine
+improved jump jet
+improved jump jet
+improved jump jet
+improved jump jet
+improved jump jet
+improved jump jet
+improved jump jet
+improved jump jet
+is medium laser
+
+Right Arm:
+shoulder
+upper arm actuator
+light ppc
+light ppc
+ppc capacitor
+is endo steel
+is endo steel
+is endo steel
+is endo steel
+is endo steel
+is endo steel
+-Empty-
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+istargeting computer
+istargeting computer
+
+Right Torso:
+is xl engine
+is xl engine
+is xl engine
+improved jump jet
+improved jump jet
+improved jump jet
+improved jump jet
+improved jump jet
+improved jump jet
+improved jump jet
+improved jump jet
+is medium laser
+
+Era:3108
+

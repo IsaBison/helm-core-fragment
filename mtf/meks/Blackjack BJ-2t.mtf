@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Blackjack
+
+Model:BJ-2t
+
+Mass:45
+
+Myomer:Standard
+
+Heat Sinks:11 double
+
+Engine:180 fusion engine
+
+Config:Biped BattleMech
+
+Techbase:Inner Sphere
+
+Walk Mp:4
+
+Structure:standard internal
+
+Cockpit:standard cockpit
+
+Gyro:standard gyro
+
+Armor:standard armor
+
+La Armor:12
+
+Ra Armor:12
+
+Lt Armor:15
+
+Rt Armor:15
+
+Ct Armor:18
+
+Hd Armor:9
+
+Ll Armor:17
+
+Rl Armor:17
+
+Rtl Armor:6
+
+Rtr Armor:6
+
+Rtc Armor:9
+
+Center Torso:
+fusion engine
+fusion engine
+fusion engine
+gyro
+gyro
+gyro
+gyro
+fusion engine
+fusion engine
+fusion engine
+-Empty-
+-Empty-
+
+Head:
+life support
+sensors
+cockpit
+-Empty-
+sensors
+life support
+
+Left Arm:
+shoulder
+upper arm actuator
+is er large laser
+is er large laser
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+jump jet
+jump jet
+
+Left Torso:
+isdoubleheatsink
+isdoubleheatsink
+isdoubleheatsink
+isdoubleheatsink
+isdoubleheatsink
+isdoubleheatsink
+is srm 4
+is ammo srm 4
+iscase
+-Empty-
+-Empty-
+-Empty-
+
+Right Arm:
+shoulder
+upper arm actuator
+is er large laser
+is er large laser
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+jump jet
+jump jet
+
+Right Torso:
+isdoubleheatsink
+isdoubleheatsink
+isdoubleheatsink
+isdoubleheatsink
+isdoubleheatsink
+isdoubleheatsink
+is srm 4
+is ammo srm 4
+iscase
+-Empty-
+-Empty-
+-Empty-
+
+Era:3050
+

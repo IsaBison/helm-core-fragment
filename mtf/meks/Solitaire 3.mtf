@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Solitaire
+
+Model:3
+
+Mass:25
+
+Myomer:Standard
+
+Heat Sinks:10 double
+
+Engine:250 clan xl engine
+
+Config:Biped BattleMech
+
+Techbase:Clan
+
+Walk Mp:10
+
+Structure:clan endo steel
+
+Cockpit:standard cockpit
+
+Gyro:standard gyro
+
+Armor:cl ferro-fibrous armor
+
+La Armor:8
+
+Ra Armor:8
+
+Lt Armor:9
+
+Rt Armor:9
+
+Ct Armor:10
+
+Hd Armor:9
+
+Ll Armor:12
+
+Rl Armor:12
+
+Rtl Armor:3
+
+Rtr Armor:3
+
+Rtc Armor:3
+
+Center Torso:
+clan xl engine
+clan xl engine
+clan xl engine
+gyro
+gyro
+gyro
+gyro
+clan xl engine
+clan xl engine
+clan xl engine
+clersmalllaser
+cl supercharger
+
+Head:
+life support
+sensors
+cockpit
+-Empty-
+sensors
+life support
+
+Left Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+clan endo steel
+cl ferro-fibrous armor
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+clan endo steel
+cl ferro-fibrous armor
+
+Left Torso:
+clan xl engine
+clan xl engine
+clheavysmalllaser
+clersmalllaser
+clan endo steel
+clan endo steel
+cl ferro-fibrous armor
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+clan endo steel
+cl ferro-fibrous armor
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+clan endo steel
+cl ferro-fibrous armor
+
+Right Torso:
+clan xl engine
+clan xl engine
+climprovedheavylargelaser
+climprovedheavylargelaser
+climprovedheavylargelaser
+clan endo steel
+cl ferro-fibrous armor
+cl ferro-fibrous armor
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Era:3106
+

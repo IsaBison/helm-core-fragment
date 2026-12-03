@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Hollander
+
+Model:BZK-W4
+
+Mass:35
+
+Myomer:Standard
+
+Heat Sinks:10 single
+
+Engine:175 is xl engine
+
+Config:Biped BattleMech
+
+Techbase:Inner Sphere
+
+Walk Mp:5
+
+Structure:is composite
+
+Cockpit:small cockpit
+
+Gyro:standard gyro
+
+Armor:is heavy ferro-fibrous armor
+
+La Armor:5
+
+Ra Armor:5
+
+Lt Armor:8
+
+Rt Armor:8
+
+Ct Armor:10
+
+Hd Armor:8
+
+Ll Armor:8
+
+Rl Armor:8
+
+Rtl Armor:3
+
+Rtr Armor:3
+
+Rtc Armor:3
+
+Center Torso:
+is xl engine
+is xl engine
+is xl engine
+gyro
+gyro
+gyro
+gyro
+is xl engine
+is xl engine
+is xl engine
+is improved heavy gauss rifle
+is improved heavy gauss rifle
+
+Head:
+life support
+sensors
+small cockpit
+sensors
+heat sink
+is heavy ferro-fibrous armor
+
+Left Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+heat sink
+is heavy ferro-fibrous armor
+
+Left Torso:
+is xl engine
+is xl engine
+is xl engine
+is improved heavy gauss ammo
+is improved heavy gauss ammo
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+heat sink
+is heavy ferro-fibrous armor
+
+Right Torso:
+is xl engine
+is xl engine
+is xl engine
+is improved heavy gauss rifle
+is improved heavy gauss rifle
+is improved heavy gauss rifle
+is improved heavy gauss rifle
+is improved heavy gauss rifle
+is improved heavy gauss rifle
+is improved heavy gauss rifle
+is improved heavy gauss rifle
+is improved heavy gauss rifle
+
+Era:3070
+

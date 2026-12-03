@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Mad Dog Mk IV
+
+Clanname:Vulture Mk IV
+
+Model:E
+
+Mass:60
+
+Myomer:Standard
+
+Heat Sinks:12 double
+
+Engine:300 clan xl engine
+
+Config:Biped BattleMech
+
+Techbase:Clan
+
+Walk Mp:5
+
+Structure:clan endo steel
+
+Cockpit:standard cockpit
+
+Gyro:standard gyro
+
+Armor:cl ferro-lamellor armor
+
+La Armor:20
+
+Ra Armor:20
+
+Lt Armor:20
+
+Rt Armor:20
+
+Ct Armor:30
+
+Hd Armor:9
+
+Ll Armor:28
+
+Rl Armor:28
+
+Rtl Armor:8
+
+Rtr Armor:8
+
+Rtc Armor:10
+
+Center Torso:
+clan xl engine
+clan xl engine
+clan xl engine
+gyro
+gyro
+gyro
+gyro
+clan xl engine
+clan xl engine
+clan xl engine
+clersmalllaser
+clersmalllaser
+
+Head:
+life support
+sensors
+cockpit
+clan endo steel
+sensors
+life support
+
+Left Arm:
+shoulder
+upper arm actuator
+clprotomekac8
+clprotomekac8
+clprotomekac8
+clprotomekac8
+clan protomek ac/8 ammo
+clan protomek ac/8 ammo
+cl ferro-lamellor armor
+cl ferro-lamellor armor
+cl ferro-lamellor armor
+cl ferro-lamellor armor
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+cl ferro-lamellor armor
+cl ferro-lamellor armor
+
+Left Torso:
+clan xl engine
+clan xl engine
+cl streak srm 6
+cl streak srm 6
+cl streak srm 6
+cl streak srm 6
+clan streak srm 6 ammo
+cllightactiveprobe
+clan endo steel
+clan endo steel
+clan endo steel
+-Empty-
+
+Right Arm:
+shoulder
+upper arm actuator
+climprovedmediumheavylaser
+climprovedmediumheavylaser
+cl ferro-lamellor armor
+cl ferro-lamellor armor
+cl ferro-lamellor armor
+cl ferro-lamellor armor
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+cl ferro-lamellor armor
+cl ferro-lamellor armor
+
+Right Torso:
+clan xl engine
+clan xl engine
+cl streak srm 6
+cl streak srm 6
+cl streak srm 6
+cl streak srm 6
+clan streak srm 6 ammo
+clecmsuite
+clan endo steel
+clan endo steel
+clan endo steel
+-Empty-
+

@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Falconer
+
+Model:FLC-11R
+
+Mass:75
+
+Myomer:Standard
+
+Heat Sinks:11 double
+
+Engine:375 is xl engine
+
+Config:Biped BattleMech
+
+Techbase:Inner Sphere
+
+Walk Mp:5
+
+Structure:is endo steel
+
+Cockpit:standard cockpit
+
+Gyro:standard gyro
+
+Armor:is light ferro-fibrous armor
+
+La Armor:22
+
+Ra Armor:22
+
+Lt Armor:22
+
+Rt Armor:22
+
+Ct Armor:32
+
+Hd Armor:9
+
+Ll Armor:22
+
+Rl Armor:22
+
+Rtl Armor:7
+
+Rtr Armor:7
+
+Rtc Armor:8
+
+Center Torso:
+is xl engine
+is xl engine
+is xl engine
+gyro
+gyro
+gyro
+gyro
+is xl engine
+is xl engine
+is xl engine
+jump jet
+is endo steel
+
+Head:
+life support
+sensors
+cockpit
+is endo steel
+sensors
+life support
+
+Left Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+heavy ppc
+heavy ppc
+heavy ppc
+heavy ppc
+is endo steel
+is endo steel
+is light ferro-fibrous armor
+is light ferro-fibrous armor
+is light ferro-fibrous armor
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+jump jet
+jump jet
+
+Left Torso:
+is xl engine
+is xl engine
+is xl engine
+isermediumlaser
+isermediumlaser
+is endo steel
+is endo steel
+is endo steel
+is endo steel
+is light ferro-fibrous armor
+is light ferro-fibrous armor
+is light ferro-fibrous armor
+
+Right Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+is lbx ac 10
+is lbx ac 10
+is lbx ac 10
+is lbx ac 10
+is lbx ac 10
+is lbx ac 10
+is endo steel
+is endo steel
+-Empty-
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+jump jet
+jump jet
+
+Right Torso:
+is xl engine
+is xl engine
+is xl engine
+isermediumlaser
+isermediumlaser
+is lb 10-x ac ammo
+is lb 10-x cluster ammo
+is endo steel
+is endo steel
+is endo steel
+is endo steel
+is light ferro-fibrous armor
+
+Era:3081
+

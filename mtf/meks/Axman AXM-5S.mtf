@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Axman
+
+Model:AXM-5S
+
+Mass:65
+
+Myomer:Standard
+
+Heat Sinks:10 double
+
+Engine:325 clan xl engine
+
+Config:Biped BattleMech
+
+Techbase:Mixed (IS Chassis)
+
+Walk Mp:5
+
+Structure:is endo steel
+
+Cockpit:standard cockpit
+
+Gyro:standard gyro
+
+Armor:standard armor
+
+La Armor:19
+
+Ra Armor:19
+
+Lt Armor:20
+
+Rt Armor:20
+
+Ct Armor:25
+
+Hd Armor:9
+
+Ll Armor:25
+
+Rl Armor:25
+
+Rtl Armor:10
+
+Rtr Armor:10
+
+Rtc Armor:10
+
+Center Torso:
+clan xl engine
+clan xl engine
+clan xl engine
+gyro
+gyro
+gyro
+gyro
+clan xl engine
+clan xl engine
+clan xl engine
+is supercharger
+-Empty-
+
+Head:
+life support
+sensors
+cockpit
+is endo steel
+sensors
+life support
+
+Left Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+cl large pulse laser
+cl large pulse laser
+is endo steel
+is endo steel
+is endo steel
+is endo steel
+-Empty-
+-Empty-
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+clermediumlaser
+clermediumlaser
+
+Left Torso:
+clan xl engine
+clan xl engine
+clatm6
+clatm6
+clatm6
+clan ammo atm-6 he
+clan ammo atm-6
+clan ammo atm-6 er
+iscase
+is endo steel
+is endo steel
+is endo steel
+
+Right Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+hatchet
+hatchet
+hatchet
+hatchet
+hatchet
+is endo steel
+is endo steel
+is endo steel
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+clermediumlaser
+clermediumlaser
+
+Right Torso:
+clan xl engine
+clan xl engine
+clatm6
+clatm6
+clatm6
+clan ammo atm-6 he
+clan ammo atm-6
+clan ammo atm-6 er
+iscase
+is endo steel
+is endo steel
+is endo steel
+
+Era:3068
+

@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Hermes III
+
+Model:HER-7K
+
+Mass:40
+
+Myomer:Standard
+
+Heat Sinks:12 double
+
+Engine:240 is xl engine
+
+Config:Biped BattleMech
+
+Techbase:Mixed (IS Chassis)
+
+Walk Mp:6
+
+Structure:standard internal
+
+Cockpit:standard cockpit
+
+Gyro:standard gyro
+
+Armor:is heavy ferro-fibrous armor
+
+La Armor:11
+
+Ra Armor:11
+
+Lt Armor:14
+
+Rt Armor:14
+
+Ct Armor:17
+
+Hd Armor:9
+
+Ll Armor:14
+
+Rl Armor:14
+
+Rtl Armor:5
+
+Rtr Armor:5
+
+Rtc Armor:5
+
+Center Torso:
+is xl engine
+is xl engine
+is xl engine
+gyro
+gyro
+gyro
+gyro
+is xl engine
+is xl engine
+is xl engine
+isangelecmsuite
+isangelecmsuite
+
+Head:
+life support
+sensors
+cockpit
+isc3slaveunit
+sensors
+life support
+
+Left Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+
+Left Torso:
+is xl engine
+is xl engine
+is xl engine
+isdoubleheatsink
+isdoubleheatsink
+isdoubleheatsink
+isdoubleheatsink
+isdoubleheatsink
+isdoubleheatsink
+clerlargelaser
+is supercharger
+is heavy ferro-fibrous armor
+
+Right Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+is heavy ferro-fibrous armor
+is heavy ferro-fibrous armor
+
+Right Torso:
+is xl engine
+is xl engine
+is xl engine
+isdoubleheatsink
+isdoubleheatsink
+isdoubleheatsink
+clerlargelaser
+istargeting computer
+istargeting computer
+bloodhoundactiveprobe
+bloodhoundactiveprobe
+bloodhoundactiveprobe
+
+Era:3151
+

@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Axman
+
+Model:AXM-5R
+
+Mass:65
+
+Myomer:Standard
+
+Heat Sinks:10 double
+
+Engine:260 clan xl engine
+
+Config:Biped BattleMech
+
+Techbase:Mixed (IS Chassis)
+
+Walk Mp:4
+
+Structure:standard internal
+
+Cockpit:standard cockpit
+
+Gyro:heavy duty gyro
+
+Armor:is ferro-fibrous armor
+
+La Armor:17
+
+Ra Armor:17
+
+Lt Armor:21
+
+Rt Armor:21
+
+Ct Armor:28
+
+Hd Armor:9
+
+Ll Armor:24
+
+Rl Armor:24
+
+Rtl Armor:6
+
+Rtr Armor:6
+
+Rtc Armor:6
+
+Center Torso:
+clan xl engine
+clan xl engine
+clan xl engine
+heavy duty gyro
+heavy duty gyro
+heavy duty gyro
+heavy duty gyro
+clan xl engine
+clan xl engine
+clan xl engine
+is ferro-fibrous armor
+-Empty-
+
+Head:
+life support
+sensors
+cockpit
+is ferro-fibrous armor
+sensors
+life support
+
+Left Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+cl large pulse laser
+cl large pulse laser
+is ferro-fibrous armor
+is ferro-fibrous armor
+is ferro-fibrous armor
+is ferro-fibrous armor
+-Empty-
+-Empty-
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+jump jet
+jump jet
+
+Left Torso:
+clan xl engine
+clan xl engine
+cl lrm 15
+cl lrm 15
+clartemisiv
+clan ammo lrm-15
+clan ammo lrm-15
+iscase
+is ferro-fibrous armor
+is ferro-fibrous armor
+is ferro-fibrous armor
+is ferro-fibrous armor
+
+Right Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+cl medium pulse laser
+cl medium pulse laser
+cl medium pulse laser
+hatchet
+hatchet
+hatchet
+hatchet
+hatchet
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+jump jet
+jump jet
+
+Right Torso:
+clan xl engine
+clan xl engine
+cl lrm 15
+cl lrm 15
+clartemisiv
+is ferro-fibrous armor
+is ferro-fibrous armor
+is ferro-fibrous armor
+is ferro-fibrous armor
+-Empty-
+-Empty-
+-Empty-
+
+Era:3068
+

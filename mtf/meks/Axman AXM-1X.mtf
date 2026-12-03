@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Axman
+
+Model:AXM-1X
+
+Mass:65
+
+Myomer:Standard
+
+Heat Sinks:10 single
+
+Engine:260 fusion engine
+
+Config:Biped BattleMech
+
+Techbase:Inner Sphere
+
+Walk Mp:4
+
+Structure:standard internal
+
+Cockpit:standard cockpit
+
+Gyro:standard gyro
+
+Armor:standard armor
+
+La Armor:15
+
+Ra Armor:15
+
+Lt Armor:20
+
+Rt Armor:20
+
+Ct Armor:23
+
+Hd Armor:9
+
+Ll Armor:20
+
+Rl Armor:20
+
+Rtl Armor:6
+
+Rtr Armor:6
+
+Rtc Armor:6
+
+Center Torso:
+fusion engine
+fusion engine
+fusion engine
+gyro
+gyro
+gyro
+gyro
+fusion engine
+fusion engine
+fusion engine
+-Empty-
+-Empty-
+
+Head:
+life support
+sensors
+cockpit
+-Empty-
+sensors
+life support
+
+Left Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+is large laser
+is large laser
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+jump jet
+jump jet
+
+Left Torso:
+is ammo ac/10
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+is medium laser
+is medium laser
+hatchet
+hatchet
+hatchet
+hatchet
+hatchet
+-Empty-
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+jump jet
+jump jet
+
+Right Torso:
+autocannon/10
+autocannon/10
+autocannon/10
+autocannon/10
+autocannon/10
+autocannon/10
+autocannon/10
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Era:3048
+

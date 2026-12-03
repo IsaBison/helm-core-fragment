@@ -1,0 +1,147 @@
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Version:1.1
+
+Chassis:Blackjack
+
+Model:BJ-2A
+
+Mass:45
+
+Myomer:Standard
+
+Heat Sinks:12 double
+
+Engine:180 fusion engine
+
+Config:Biped BattleMech
+
+Techbase:Clan
+
+Walk Mp:4
+
+Structure:standard internal
+
+Cockpit:standard cockpit
+
+Gyro:standard gyro
+
+Armor:standard armor
+
+La Armor:14
+
+Ra Armor:14
+
+Lt Armor:16
+
+Rt Armor:16
+
+Ct Armor:18
+
+Hd Armor:9
+
+Ll Armor:18
+
+Rl Armor:18
+
+Rtl Armor:6
+
+Rtr Armor:6
+
+Rtc Armor:9
+
+Center Torso:
+fusion engine
+fusion engine
+fusion engine
+gyro
+gyro
+gyro
+gyro
+fusion engine
+fusion engine
+fusion engine
+-Empty-
+-Empty-
+
+Head:
+life support
+sensors
+cockpit
+cllightactiveprobe
+sensors
+life support
+
+Left Arm:
+shoulder
+upper arm actuator
+cllbxac2
+cllbxac2
+cllbxac2
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+jump jet
+jump jet
+
+Left Torso:
+cldoubleheatsink
+cldoubleheatsink
+cldoubleheatsink
+cldoubleheatsink
+cldoubleheatsink
+cldoubleheatsink
+cl heavy medium laser
+cl heavy medium laser
+cl heavy medium laser
+cl heavy medium laser
+-Empty-
+-Empty-
+
+Right Arm:
+shoulder
+upper arm actuator
+cllbxac2
+cllbxac2
+cllbxac2
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+jump jet
+jump jet
+
+Right Torso:
+cldoubleheatsink
+cldoubleheatsink
+cldoubleheatsink
+cldoubleheatsink
+cl heavy medium laser
+cl heavy medium laser
+cl heavy medium laser
+cl heavy medium laser
+clan lb 2-x ac ammo
+-Empty-
+-Empty-
+-Empty-
+
+Era:3081
+
