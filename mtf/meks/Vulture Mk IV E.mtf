@@ -1,19 +1,15 @@
-Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocToMTF v0.1
+Generator:Flechs Sheet Reader v0.1 |> Flechs SheetDocParser v0.1
 Version:1.1
 
-Chassis:Mad Dog Mk IV
+Chassis:Vulture Mk IV
 
-Clanname:Vulture Mk IV
+Clanname:Mad Dog Mk IV
 
 Model:E
 
-Mass:60
+Source:BattleTech Core Box
 
-Myomer:Standard
-
-Heat Sinks:12 double
-
-Engine:300 clan xl engine
+Era:3140
 
 Config:Biped BattleMech
 
@@ -21,13 +17,25 @@ Techbase:Clan
 
 Walk Mp:5
 
-Structure:clan endo steel
+Jump Mp:0
 
-Cockpit:standard cockpit
+Rules Level:3
 
-Gyro:standard gyro
+Mass:60
 
-Armor:cl ferro-lamellor armor
+Engine:300 xl (clan) engine
+
+Structure:clan endo-steel
+
+Myomer:Standard
+
+Heat Sinks:12 double
+
+Cockpit:standard
+
+Gyro:standard
+
+Armor:ferro-lamellor(clan)
 
 La Armor:20
 
@@ -52,72 +60,72 @@ Rtr Armor:8
 Rtc Armor:10
 
 Center Torso:
-clan xl engine
-clan xl engine
-clan xl engine
+xl (clan) engine
+xl (clan) engine
+xl (clan) engine
 gyro
 gyro
 gyro
 gyro
-clan xl engine
-clan xl engine
-clan xl engine
-clersmalllaser
-clersmalllaser
+xl (clan) engine
+xl (clan) engine
+xl (clan) engine
+clan er small laser
+clan er small laser
 
 Head:
 life support
 sensors
 cockpit
-clan endo steel
+clan endo-steel
 sensors
 life support
 
 Left Arm:
 shoulder
 upper arm actuator
-clprotomekac8
-clprotomekac8
-clprotomekac8
-clprotomekac8
-clan protomek ac/8 ammo
-clan protomek ac/8 ammo
-cl ferro-lamellor armor
-cl ferro-lamellor armor
-cl ferro-lamellor armor
-cl ferro-lamellor armor
+clprotomechac8
+clprotomechac8
+clprotomechac8
+clprotomechac8
+clan protomech ac/8 ammo
+clan protomech ac/8 ammo
+ferro-lamellor(clan)
+ferro-lamellor(clan)
+ferro-lamellor(clan)
+ferro-lamellor(clan)
 
 Left Leg:
 hip
 upper leg actuator
 lower leg actuator
 foot actuator
-cl ferro-lamellor armor
-cl ferro-lamellor armor
+ferro-lamellor(clan)
+ferro-lamellor(clan)
 
 Left Torso:
-clan xl engine
-clan xl engine
-cl streak srm 6
-cl streak srm 6
-cl streak srm 6
-cl streak srm 6
-clan streak srm 6 ammo
-cllightactiveprobe
-clan endo steel
-clan endo steel
-clan endo steel
+xl (clan) engine
+xl (clan) engine
+clstreaksrm6
+clstreaksrm6
+clstreaksrm6
+clstreaksrm6
+clan ammo streak-6
+clan light active probe
+clan endo-steel
+clan endo-steel
+clan endo-steel
 -Empty-
 
 Right Arm:
 shoulder
 upper arm actuator
-climprovedmediumheavylaser
-climprovedmediumheavylaser
-cl ferro-lamellor armor
-cl ferro-lamellor armor
-cl ferro-lamellor armor
-cl ferro-lamellor armor
+clan improved heavy medium laser
+clan improved heavy medium laser
+ferro-lamellor(clan)
+ferro-lamellor(clan)
+ferro-lamellor(clan)
+ferro-lamellor(clan)
 -Empty-
 -Empty-
 -Empty-
@@ -128,20 +136,20 @@ hip
 upper leg actuator
 lower leg actuator
 foot actuator
-cl ferro-lamellor armor
-cl ferro-lamellor armor
+ferro-lamellor(clan)
+ferro-lamellor(clan)
 
 Right Torso:
-clan xl engine
-clan xl engine
-cl streak srm 6
-cl streak srm 6
-cl streak srm 6
-cl streak srm 6
-clan streak srm 6 ammo
-clecmsuite
-clan endo steel
-clan endo steel
-clan endo steel
+xl (clan) engine
+xl (clan) engine
+clstreaksrm6
+clstreaksrm6
+clstreaksrm6
+clstreaksrm6
+clan ammo streak-6
+clan ecm suite
+clan endo-steel
+clan endo-steel
+clan endo-steel
 -Empty-
 
