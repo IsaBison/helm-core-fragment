@@ -1,0 +1,134 @@
+Generator:Flechs TRO parser v0.1 → Flechs TRODoc Parser v0.1
+Version:1.1
+
+Chassis:Grand Titan
+Model:T-IT-N10X
+Source:BattleTech: Shrapnel, Issue #26
+Era:3140
+Config:Biped
+Techbase:Inner Sphere
+Walk Mp:4
+Jump Mp:0
+Rules Level:2
+Mass:100
+Engine:400 is xl engine
+Structure:is endo steel
+Myomer:Standard
+Heat Sinks:10 is double
+Cockpit:standard cockpit
+Gyro:standard gyro
+Armor:standard armor
+La Armor:29
+Ra Armor:29
+Lt Armor:31
+Rt Armor:31
+Ct Armor:42
+Hd Armor:9
+Ll Armor:38
+Rl Armor:38
+Rtl Armor:11
+Rtr Armor:11
+Rtc Armor:19
+
+Center Torso:
+engine
+engine
+engine
+gyro
+gyro
+gyro
+gyro
+engine
+engine
+engine
+isams ammo
+is endo steel
+
+
+Head:
+life support
+sensors
+cockpit
+isantimissilesystem
+sensors
+life support
+
+
+Left Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+is lrm 15
+is lrm 15
+is lrm 15
+isartemisiv
+is medium pulse laser
+is streak srm 2 (os)
+is endo steel
+is endo steel
+
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+is endo steel
+is endo steel
+
+
+Left Torso:
+engine
+engine
+engine
+is srm 6
+is srm 6
+isartemisiv
+is small pulse laser (R)
+islrm15 ammo artemis-iv-capable
+is endo steel
+is endo steel
+is endo steel
+-Empty-
+
+
+Right Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+is large pulse laser
+is large pulse laser
+is large pulse laser
+is large pulse laser
+is medium pulse laser
+is streak srm 2 (os)
+is endo steel
+is endo steel
+
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+is endo steel
+is endo steel
+
+
+Right Torso:
+engine
+engine
+engine
+is srm 6
+is srm 6
+isartemisiv
+is ammo srm 6 artemis-iv-capable
+is small pulse laser (R)
+is endo steel
+is endo steel
+-Empty-
+-Empty-
+
+Role:Brawler

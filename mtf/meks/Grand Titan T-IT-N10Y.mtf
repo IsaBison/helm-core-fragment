@@ -1,0 +1,134 @@
+Generator:Flechs TRO parser v0.1 → Flechs TRODoc Parser v0.1
+Version:1.1
+
+Chassis:Grand Titan
+Model:T-IT-N10Y
+Source:BattleTech: Shrapnel, Issue #26
+Era:3140
+Config:Biped
+Techbase:Inner Sphere
+Walk Mp:4
+Jump Mp:0
+Rules Level:4
+Mass:100
+Engine:400 is xxl engine
+Structure:standard internal
+Myomer:Standard
+Heat Sinks:12 is double
+Cockpit:standard cockpit
+Gyro:standard gyro
+Armor:standard armor
+La Armor:29
+Ra Armor:29
+Lt Armor:31
+Rt Armor:31
+Ct Armor:42
+Hd Armor:9
+Ll Armor:38
+Rl Armor:38
+Rtl Armor:11
+Rtr Armor:11
+Rtc Armor:19
+
+Center Torso:
+engine
+engine
+engine
+gyro
+gyro
+gyro
+gyro
+engine
+engine
+engine
+isams ammo
+-Empty-
+
+
+Head:
+life support
+sensors
+cockpit
+isantimissilesystem
+sensors
+life support
+
+
+Left Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+is lrm 15
+is lrm 15
+is lrm 15
+isartemisiv
+is medium pulse laser
+is streak srm 2 (os)
+-Empty-
+-Empty-
+
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+-Empty-
+-Empty-
+
+
+Left Torso:
+engine
+engine
+engine
+engine
+engine
+engine
+is srm 6
+is srm 6
+isartemisiv
+is small pulse laser (R)
+islrm15 ammo artemis-iv-capable
+islrm15 ammo artemis-iv-capable
+
+
+Right Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+is large pulse laser
+is large pulse laser
+is large pulse laser
+is large pulse laser
+is medium pulse laser
+is streak srm 2 (os)
+-Empty-
+-Empty-
+
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+-Empty-
+-Empty-
+
+
+Right Torso:
+engine
+engine
+engine
+engine
+engine
+engine
+is srm 6
+is srm 6
+isartemisiv
+is ammo srm 6 artemis-iv-capable
+is ammo srm 6 artemis-iv-capable
+is small pulse laser (R)
+
+Role:Brawler

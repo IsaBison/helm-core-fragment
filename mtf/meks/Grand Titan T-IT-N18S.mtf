@@ -1,0 +1,134 @@
+Generator:Flechs TRO parser v0.1 → Flechs TRODoc Parser v0.1
+Version:1.1
+
+Chassis:Grand Titan
+Model:T-IT-N18S
+Source:BattleTech: Shrapnel, Issue #26
+Era:3140
+Config:Biped
+Techbase:Inner Sphere
+Walk Mp:4
+Jump Mp:2
+Rules Level:3
+Mass:100
+Engine:400 is xl engine
+Structure:is endo steel
+Myomer:Standard
+Heat Sinks:10 is double
+Cockpit:standard cockpit
+Gyro:compact gyro
+Armor:standard armor
+La Armor:29
+Ra Armor:29
+Lt Armor:31
+Rt Armor:31
+Ct Armor:42
+Hd Armor:9
+Ll Armor:38
+Rl Armor:38
+Rtl Armor:11
+Rtr Armor:11
+Rtc Armor:19
+
+Center Torso:
+engine
+engine
+engine
+gyro
+gyro
+engine
+engine
+engine
+is improved heavy gauss rifle (Split)
+is improved heavy gauss rifle (Split)
+is improved heavy gauss rifle (Split)
+iscaseii
+
+
+Head:
+life support
+sensors
+cockpit
+is endo steel
+sensors
+life support
+
+
+Left Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+isermediumlaser
+is guardian ecm
+is guardian ecm
+is endo steel
+is endo steel
+is endo steel
+is endo steel
+is endo steel
+
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+jump jet
+is endo steel
+
+
+Left Torso:
+engine
+engine
+engine
+is improved heavy gauss ammo
+is improved heavy gauss ammo
+ismasc
+ismasc
+ismasc
+ismasc
+ismasc
+is supercharger
+is endo steel
+
+
+Right Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+isermediumlaser
+is improved heavy gauss ammo
+is improved heavy gauss ammo
+is endo steel
+is endo steel
+is endo steel
+is endo steel
+is endo steel
+
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+jump jet
+is endo steel
+
+
+Right Torso:
+engine
+engine
+engine
+is improved heavy gauss rifle (Split)
+is improved heavy gauss rifle (Split)
+is improved heavy gauss rifle (Split)
+is improved heavy gauss rifle (Split)
+is improved heavy gauss rifle (Split)
+is improved heavy gauss rifle (Split)
+is improved heavy gauss rifle (Split)
+is improved heavy gauss rifle (Split)
+iscaseii
+
+Role:Sniper

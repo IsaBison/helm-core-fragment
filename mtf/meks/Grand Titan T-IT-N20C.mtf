@@ -1,0 +1,134 @@
+Generator:Flechs TRO parser v0.1 → Flechs TRODoc Parser v0.1
+Version:1.1
+
+Chassis:Grand Titan
+Model:T-IT-N20C
+Source:BattleTech: Shrapnel, Issue #26
+Era:3140
+Config:Biped
+Techbase:Mixed (IS Chassis)
+Walk Mp:4
+Jump Mp:0
+Rules Level:3
+Mass:100
+Engine:400 clan xl engine
+Structure:is endo steel
+Myomer:Standard
+Heat Sinks:17 clan double
+Cockpit:standard cockpit
+Gyro:standard gyro
+Armor:standard armor
+La Armor:29
+Ra Armor:29
+Lt Armor:31
+Rt Armor:31
+Ct Armor:42
+Hd Armor:9
+Ll Armor:38
+Rl Armor:38
+Rtl Armor:11
+Rtr Armor:11
+Rtc Armor:19
+
+Center Torso:
+engine
+engine
+engine
+gyro
+gyro
+gyro
+gyro
+engine
+engine
+engine
+is supercharger
+is endo steel
+
+
+Head:
+life support
+sensors
+cockpit
+clersmalllaser
+sensors
+life support
+
+
+Left Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+cl lrm 15
+cl lrm 15
+clartemisv
+clartemisv
+clermediumlaser
+is endo steel
+is endo steel
+is endo steel
+
+
+Left Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+is endo steel
+is endo steel
+
+
+Left Torso:
+engine
+engine
+clersmalllaser (R)
+cl streak srm 6
+cl streak srm 6
+clan streak srm 6 ammo
+clan streak srm 6 ammo
+clan ammo lrm-15 artemis-v-capable
+clan ammo lrm-15 artemis-v-capable
+iscaseii
+is endo steel
+is endo steel
+
+
+Right Arm:
+shoulder
+upper arm actuator
+lower arm actuator
+hand actuator
+issnppc
+issnppc
+issnppc
+issnppc
+ppc capacitor
+ppc capacitor
+clermediumlaser
+is endo steel
+
+
+Right Leg:
+hip
+upper leg actuator
+lower leg actuator
+foot actuator
+is endo steel
+is endo steel
+
+
+Right Torso:
+engine
+engine
+cl streak srm 6
+cl streak srm 6
+clersmalllaser (R)
+is endo steel
+is endo steel
+is endo steel
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Role:Brawler
